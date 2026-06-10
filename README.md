@@ -3,9 +3,9 @@
 A CNN-based binary image classifier built from scratch using TensorFlow and Keras.
 
 ## 📊 Results
-- **Test Accuracy:** 78.74%
-- **Training Epochs:** 10
-- **Dataset:** 10,032 images (cats + dogs)
+- Test Accuracy:78.74%
+- Training Epochs:10
+- Dataset:10,032 images (cats + dogs)
 
 ## 🏗️ Model Architecture
 - 3 × Conv2D + MaxPooling blocks
